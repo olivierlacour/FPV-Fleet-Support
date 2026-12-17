@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 
@@ -34,7 +35,37 @@
             </div>
         </section>
 
-                <article class="page-content shell">
+        <article class="page-content shell">
+
+            <section class="release">
+                <h2>Version 2.1</h2>
+                <time>December 2026</time>
+
+                <h3>New</h3>
+                <ul>
+                    <li>Battery chemistry selection, including LiPo, LiHV, Li-ion, LiFe and other battery types.</li>
+                    <li>Battery type selection available when adding or editing a battery configuration.</li>
+                    <li>Automatic nominal voltage calculation based on battery chemistry and cell count.</li>
+                    <li>Battery discharge rate (C rating) field.</li>
+                    <li>Improved battery configuration details, displaying battery type, cell count and capacity together.</li>
+                    <li>Battery chemistry and discharge rate included in backup exports.</li>
+                </ul>
+
+                <h3>Improved</h3>
+                <ul>
+                    <li>Cleaner and more readable Battery Configurations presentation in Drone Details.</li>
+                    <li>Battery information displayed in a more compact and structured layout.</li>
+                    <li>Consistent battery type and voltage handling when adding, editing and restoring configurations.</li>
+                    <li>Backup and restore workflow extended to preserve the complete battery configuration.</li>
+                </ul>
+
+                <h3>Fixed</h3>
+                <ul>
+                    <li>Backup import now restores battery chemistry correctly.</li>
+                    <li>Previous backup files remain compatible with the new battery configuration fields.</li>
+                    <li>Missing battery type information in older backups defaults to LiPo.</li>
+                </ul>
+            </section>
 
             <section class="release">
                 <h2>Version 2.0</h2>
